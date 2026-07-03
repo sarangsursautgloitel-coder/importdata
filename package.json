@@ -1,0 +1,28 @@
+{
+  "name": "pratice",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon src/server.js",
+    "migrate:generate": "drizzle-kit generate --config ./drizzle.config.js --name init",
+    "migrate:push": "drizzle-kit push --config ./drizzle.config.js",
+    "migrate:dev": "drizzle-kit dev --config ./drizzle.config.js",
+    "studio": "drizzle-kit studio --config ./drizzle.config.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "drizzle-kit": "^0.31.10",
+    "drizzle-orm": "^0.45.2",
+    "express": "^5.2.1",
+    "multer": "^2.2.0",
+    "pg": "^8.22.0",
+    "xlsx": "^0.18.5",
+    "zod": "^4.4.3"
+  }
+}
